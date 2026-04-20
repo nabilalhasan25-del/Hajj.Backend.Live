@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hajj.Api/Hajj.Api.csproj" />
+  <Project Path="Hajj.Application/Hajj.Application.csproj" />
+  <Project Path="Hajj.Domain/Hajj.Domain.csproj" />
+  <Project Path="Hajj.Infrastructure/Hajj.Infrastructure.csproj" />
+</Solution>
